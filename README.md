@@ -6,8 +6,9 @@ pinned to the revision the patches were made for.
 
 ## You need
 
-- The usual LineageOS build packages, `repo`, `git-lfs`, and
-  `gcc-aarch64-linux-gnu` (for U-Boot)
+- The usual LineageOS build packages, `repo` and `git-lfs`
+- An aarch64 GCC for U-Boot. On Ubuntu or Debian:
+  `sudo apt install gcc-aarch64-linux-gnu`
 - About 48 GB of RAM and swap together
 - Several hundred GB of free disk space
 
